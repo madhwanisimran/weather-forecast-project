@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background: url("image.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-container {
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(0, 0, 0);
+  opacity: 0.88;
+  position: relative;
+  top: 150px;
+  padding: 30px;
+  border-radius: 50px;
+  color: white;
+  width: 500px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+}
+
+input[type="text"] {
+  width: 75%;
+  padding: 10px;
+  margin: 10px 0;
+  flex: 1;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 1px solid transparent;
+  font-size: 16px;
+  border-radius: 20px;
+  position: absolute;
+  top: 23px;
+  left: 20px;
+}
+input:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+button {
+  width: 10%;
+  padding: 10px;
+  margin: 8px 0;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ccc;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  cursor: pointer;
+  transition: backgorund 0.3s ease;
+}
+button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+i {
+  text-align: center;
+}
+.weather-info {
+  margin-top: 15px;
+  text-align: left;
+  position: absolute;
+  left: 45px;
+  top: 90px;
+}
+h2 {
+  font-size: 3rem;
+  font-weight: 300;
+}
+#temperature {
+  font-size: 2rem;
+}
+#description,
+#humidity,
+#wind {
+  font-size: 1.5rem;
+}
+p {
+  font-size: 1rem;
+  font-weight: 200;
+}
+@media (max-width: 430px) and (min-width: 110px) {
+  .app-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    top: 100px;
+  }
+  input[type="text"] {
+    width: 100%;
+    font-size: 1rem;
+    position: static;
+    margin-top: 20px;
+  }
+  button {
+    text-align: center;
+    margin-top: 20px;
+  }
+  .weather-info {
+    position: static;
+    text-align: center;
+    margin-top: 20px;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  #temperature {
+    font-size: 1.3rem;
+  }
+  #description,
+  #humidity,
+  #wind,
+  #precipitation {
+    font-size: 1.5rem;
+  }
+}
