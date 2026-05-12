@@ -1,4 +1,4 @@
-const apiKey = "3f237314c64e377fb0fb84aa65cc6dbe";
+const apiKey = API_KEY;
 const apiUrl = "https://api.openweathermap.org/data/2.5/weather";
 
 const locationInput = document.getElementById("locationInput");
@@ -36,7 +36,7 @@ searchBtn.addEventListener("click", async () => {
 
   try {
     const response = await fetch(
-      `${apiUrl}?q=${location}&appid=${apiKey}&units=metric`
+      `${apiUrl}?q=${location}&appid=${apiKey}&units=metric`,
     );
 
     if (!response.ok) throw new Error("Weather API request failed");
